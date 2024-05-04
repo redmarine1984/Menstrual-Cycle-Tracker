@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<Distribution xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Version>2024.1.312.40</Version>
+  <Trial>true</Trial>
+  <Dependencies>
+    <Project>84f35118-2b7f-47cb-96eb-a409b3bb59cd</Project>
+    <Project>872520ea-db85-4c60-b7f1-412ff35871ef</Project>
+  </Dependencies>
+</Distribution>
