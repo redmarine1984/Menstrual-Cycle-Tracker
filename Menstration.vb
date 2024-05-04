@@ -96,6 +96,7 @@ Public Class Menstration
                 For Each col In rgvDates.Columns
                     col.TextAlignment = ContentAlignment.MiddleCenter
                 Next
+
                 'rgvDates.Columns("Date Started").Width = 20
                 'rgvDates.Columns("Estimated Next Start Date").Width = 35
                 'rgvDates.Columns("Early Start").Width = 15
