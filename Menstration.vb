@@ -70,6 +70,7 @@ Public Class Menstration
         'rgvDates.DataSource = dt
         Return dt
     End Function
+
     Private Sub getDateGrid()
         Try
             If rgvDates.Columns.Count > 0 Then rgvDates.Columns.Clear()
@@ -116,6 +117,7 @@ Public Class Menstration
         rtxtNextStart.Text = nextStart.ToString("D")
 
     End Sub
+
     Private Function getData()
         Dim dt As DataTable
         Dim nextStart As Date
