@@ -1,8 +1,9 @@
-Telerik.WinControls.UI.RadTextBox, Telerik.WinControls.UI, Version=2024.1.312.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e
-Telerik.WinControls.UI.RadButton, Telerik.WinControls.UI, Version=2024.1.312.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e
-Telerik.WinControls.UI.RadDateTimePicker, Telerik.WinControls.UI, Version=2024.1.312.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e
-Telerik.WinControls.UI.RadProgressBar, Telerik.WinControls.UI, Version=2024.1.312.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e
-Telerik.WinControls.UI.RadStepProgressBar, Telerik.WinControls.UI, Version=2024.1.312.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e
-Telerik.WinControls.UI.RadLabel, Telerik.WinControls.UI, Version=2024.1.312.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e
 Telerik.WinControls.UI.RadWaitingBar, Telerik.WinControls.UI, Version=2024.1.312.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e
+Telerik.WinControls.UI.RadProgressBar, Telerik.WinControls.UI, Version=2024.1.312.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e
+Telerik.WinControls.UI.RadDateTimePicker, Telerik.WinControls.UI, Version=2024.1.312.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e
+Telerik.WinControls.UI.RadLabel, Telerik.WinControls.UI, Version=2024.1.312.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e
+Telerik.WinControls.UI.RadStepProgressBar, Telerik.WinControls.UI, Version=2024.1.312.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e
 Telerik.WinControls.UI.RadGridView, Telerik.WinControls.GridView, Version=2024.1.312.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e
+Telerik.WinControls.UI.RadButton, Telerik.WinControls.UI, Version=2024.1.312.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e
+Telerik.WinControls.UI.RadTextBox, Telerik.WinControls.UI, Version=2024.1.312.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e
+Telerik.WinControls.UI.RadTextBoxControl, Telerik.WinControls.UI, Version=2024.1.312.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e

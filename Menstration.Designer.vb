@@ -30,6 +30,7 @@ Partial Class Menstration
         Me.rlabNextStart = New Telerik.WinControls.UI.RadLabel()
         Me.rgvDates = New Telerik.WinControls.UI.RadGridView()
         Me.rbtnSave = New Telerik.WinControls.UI.RadButton()
+        Me.rbtnLogout = New Telerik.WinControls.UI.RadButton()
         CType(Me.rdateDatePicker, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.rlabStartDate, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.rtxtNextStart, System.ComponentModel.ISupportInitialize).BeginInit()
@@ -37,6 +38,7 @@ Partial Class Menstration
         CType(Me.rgvDates, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.rgvDates.MasterTemplate, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.rbtnSave, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.rbtnLogout, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
@@ -125,11 +127,21 @@ Partial Class Menstration
         Me.rbtnSave.TabIndex = 5
         Me.rbtnSave.Text = "Save"
         '
+        'rbtnLogout
+        '
+        Me.rbtnLogout.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(128, Byte), Integer), CType(CType(128, Byte), Integer))
+        Me.rbtnLogout.Location = New System.Drawing.Point(565, 64)
+        Me.rbtnLogout.Name = "rbtnLogout"
+        Me.rbtnLogout.Size = New System.Drawing.Size(109, 41)
+        Me.rbtnLogout.TabIndex = 6
+        Me.rbtnLogout.Text = "Logout"
+        '
         'Menstration
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(700, 607)
+        Me.Controls.Add(Me.rbtnLogout)
         Me.Controls.Add(Me.rbtnSave)
         Me.Controls.Add(Me.rgvDates)
         Me.Controls.Add(Me.rlabNextStart)
@@ -148,6 +160,7 @@ Partial Class Menstration
         CType(Me.rgvDates.MasterTemplate, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.rgvDates, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.rbtnSave, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.rbtnLogout, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
         Me.PerformLayout()
@@ -160,4 +173,5 @@ Partial Class Menstration
     Friend WithEvents rlabNextStart As Telerik.WinControls.UI.RadLabel
     Friend WithEvents rgvDates As Telerik.WinControls.UI.RadGridView
     Friend WithEvents rbtnSave As Telerik.WinControls.UI.RadButton
+    Friend WithEvents rbtnLogout As Telerik.WinControls.UI.RadButton
 End Class
