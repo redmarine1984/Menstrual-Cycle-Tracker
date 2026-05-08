@@ -85,10 +85,10 @@
     <SignManifests>true</SignManifests>
   </PropertyGroup>
   <PropertyGroup>
-    <ManifestCertificateThumbprint>7EE75276750D022CAF180EB7BA84D3CFE406F66F</ManifestCertificateThumbprint>
+    <ManifestCertificateThumbprint>BF2A94A99A12B0E361EF263627BBD8D87BF479CE</ManifestCertificateThumbprint>
   </PropertyGroup>
   <PropertyGroup>
-    <ManifestKeyFile>Menstrual_Cycle_Tracker_TemporaryKey.pfx</ManifestKeyFile>
+    <ManifestKeyFile>Menstrual_Cycle_Tracker_1_TemporaryKey.pfx</ManifestKeyFile>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -184,6 +184,7 @@
     <None Include="Menstration_DateTrackerDataSet.xss">
       <DependentUpon>Menstration_DateTrackerDataSet.xsd</DependentUpon>
     </None>
+    <None Include="Menstrual_Cycle_Tracker_1_TemporaryKey.pfx" />
     <None Include="Menstrual_Cycle_Tracker_TemporaryKey.pfx" />
     <None Include="My Project\Application.myapp">
       <Generator>MyApplicationCodeGenerator</Generator>
